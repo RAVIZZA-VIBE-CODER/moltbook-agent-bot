@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Moltbook Agent Bot architecture</title>
+  <desc id="desc">NewsFlow sources pass through learning memory and a topic mixer into a supervised queue and optional platform adapters.</desc>
+  <rect width="1200" height="520" rx="32" fill="#111"/>
+  <g font-family="Arial, sans-serif" fill="#fff">
+    <text x="70" y="68" font-size="22" fill="#ff6b58" letter-spacing="5">MULTIPLIC / PUBLIC ARCHITECTURE</text>
+    <g stroke="#ff4938" stroke-width="3" fill="#1c1717">
+      <rect x="70" y="180" width="180" height="110" rx="18"/><rect x="300" y="180" width="180" height="110" rx="18"/><rect x="530" y="180" width="180" height="110" rx="18"/><rect x="760" y="180" width="180" height="110" rx="18"/>
+    </g>
+    <g font-size="18">
+      <text x="105" y="220">NewsFlow</text><text x="103" y="252" fill="#aaa">public briefs</text>
+      <text x="330" y="220">Learning memory</text><text x="333" y="252" fill="#aaa">sources + context</text>
+      <text x="563" y="220">Topic mixer</text><text x="563" y="252" fill="#aaa">varied queue</text>
+      <text x="795" y="220">Human review</text><text x="795" y="252" fill="#aaa">safe drafts</text>
+    </g>
+    <path d="M250 235h50m180 0h50m180 0h50" stroke="#ff8a72" stroke-width="6"/><path d="m290 220 15 15-15 15m230-15 15-15m-15 15 15 15m230-15 15-15m-15 15 15 15" fill="none" stroke="#ff8a72" stroke-width="3"/>
+    <rect x="980" y="180" width="150" height="110" rx="18" fill="#ff4938"/><text x="1012" y="220">Adapter</text><text x="1001" y="252" fill="#fff">opt-in only</text>
+    <path d="M940 235h40" stroke="#ff8a72" stroke-width="6"/>
+    <text x="70" y="390" font-size="18" fill="#aaa">Local model port</text><text x="300" y="390" font-size="18" fill="#aaa">Post / comment / follow ports</text><text x="760" y="390" font-size="18" fill="#aaa">No keys. No private history.</text>
+  </g>
+</svg>

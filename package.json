@@ -1,0 +1,15 @@
+{
+  "name": "moltbook-agent-bot",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Public-safe queue and learning-layer template for a supervised AI publishing agent.",
+  "type": "module",
+  "scripts": {
+    "demo": "node examples/demo.mjs",
+    "check": "node examples/demo.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "Apache-2.0"
+}
